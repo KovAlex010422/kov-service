@@ -106,7 +106,7 @@ export default function Shop() {
                 Асортимент у Facebook
               </h3>
               <a
-                href="https://www.facebook.com/svitlana.koval.cuk.321277/about?locale=uk_UA"
+                href="https://www.facebook.com/share/1FzRSULovz/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-600 font-medium hover:underline inline-block"
