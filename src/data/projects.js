@@ -4,7 +4,7 @@ export const projects = [
 
     title: "Збирання меблів",
 
-    category: "Ремонт квартир",
+    category: "Будівельні роботи",
 
     year: "2026",
 
@@ -26,7 +26,7 @@ export const projects = [
 
     title: "Укладання плитки на стіни",
 
-    category: "Ремонт квартир",
+    category: "Будівельні роботи",
 
     year: "2026",
 
@@ -48,7 +48,7 @@ export const projects = [
 
     title: "Монтаж теплої підлоги",
 
-    category: "Ремонт квартир",
+    category: "Будівельні роботи",  
 
     year: "2026",
 
@@ -530,7 +530,7 @@ export const projects = [
 
     title: "Ремонт стіни",
 
-    category: "Ремонт квартир",
+    category: "Будівельні роботи",
 
     year: "2026",
 
