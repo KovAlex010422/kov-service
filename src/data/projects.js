@@ -438,7 +438,7 @@ export const projects = [
     featured: true,
 
     description:
-      "Підготовка ділянки та укладання нового рулонного газону.",
+      "Підготовка ділянки, монтаж системи поливу та укладання рулонного газону.",
 
     cover:
       "/portfolio/landscape/lawn/turf_laying_1/process1.jpg",
