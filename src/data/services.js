@@ -71,7 +71,7 @@ export const services = [
 
   {
     id: "apartment-renovation",
-    title: "Ремонт квартир",
+    title: "Будівельні роботи",
     slug: "apartment-renovation",
     icon: "renovation",
 

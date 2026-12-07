@@ -48,7 +48,7 @@ export const projects = [
 
     title: "Монтаж теплої підлоги",
 
-    category: "Будівельні роботи",  
+    category: "Будівельні роботи",
 
     year: "2026",
 
@@ -306,7 +306,6 @@ export const projects = [
     ],
   },
 
-
   {
     id: "flowerbed-9",
 
@@ -377,7 +376,6 @@ export const projects = [
     ],
   },
 
-
   {
     id: "vertical-gardening-1",
 
@@ -400,7 +398,6 @@ export const projects = [
       "/portfolio/plantings/vertical-gardening/look2.jpg",
     ],
   },
-
 
   {
     id: "lawn-scarification-1",
@@ -524,6 +521,35 @@ export const projects = [
     ],
   },
 
+  {
+    id: "turf-laying-5",
+
+    title: "Комплексна підготовка ділянки, монтаж системи поливу, влаштування декоративних бордюрів з послідуючим облаштуванням невеличких клумб, посадка туй смарагд та укладання рулонного газону",
+
+    category: "Ландшафтні роботи",
+
+    year: "2024",
+
+    featured: true,
+
+    description:
+      "Комплексне ландшафтне перетворення подвір'я «під ключ»: виконано чорнове планування території, прокладено підземні комунікації та змонтовано систему автоматичного поливу для всіх зон озеленення. Проведено чітке зонування ділянки за допомогою встановлення декоративних бордюрів, які відділяють газон від компактних квітників, висаджено живопліт із вічнозелених туй сорту Смарагд, а фінальним етапом стало вирівнювання родючого шару ґрунту та укладання свіжого рулонного газону.",
+
+    cover:
+      "/portfolio/landscape/lawn/turf_laying_5/process9.webp",
+
+    images: [
+      "/portfolio/landscape/lawn/turf_laying_5/process1.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process2.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process3.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process4.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process5.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process6.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process7.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process8.webp",
+      "/portfolio/landscape/lawn/turf_laying_5/process9.webp",
+    ],
+  },
 
   {
     id: "repair-wall-1",
@@ -615,6 +641,30 @@ export const projects = [
 
     videos: [
       "https://www.youtube.com/embed/Dh7F6F41Y4w",
+    ],
+  },
+
+  {
+    id: "electrical-panel-assembly-1",
+
+    title: "Збірка та монтаж розподільчого електрощитка",
+
+    category: "Електрика",
+
+    year: "2024",
+
+    featured: true,
+
+    description:
+      "Професійна збірка та підключення розподільчого щитка: встановлення автоматичних вимикачів, ПЗВ, реле напруги та акуратне розведення і маркування всіх груп споживачів. Фото та відео завершеної роботи змонтую та додам згодом.",
+
+    cover:
+      "/portfolio/electrical/electrical_panel_1/process1.webp",
+
+    images: [
+      "/portfolio/electrical/electrical_panel_1/process1.webp",
+      "/portfolio/electrical/electrical_panel_1/process2.webp",
+      "/portfolio/electrical/electrical_panel_1/process3.webp",
     ],
   },
 ];
