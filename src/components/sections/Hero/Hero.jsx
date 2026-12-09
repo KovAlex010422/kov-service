@@ -1,111 +1,63 @@
 import { company } from "@/src/data/company";
-import HeroCards from "@/src/components/shared/HeroCards";
-import FeaturedProjects from "../FeaturedProjects/FeaturedProjects";
 import HeroProjectSlider from "../HeroProjectSlider/HeroProjectSlider";
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-br from-orange-50 via-white to-orange-100 py-12">
-
-      <div className="max-w-7xl mx-auto px-6">
-
-        <div className="grid lg:grid-cols-2 gap-8 items-center">
+    <section className="overflow-x-clip bg-gradient-to-br from-orange-50 via-white to-orange-100 py-8 sm:py-12">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="grid items-center gap-8 lg:grid-cols-2">
           {/* Ліва колонка */}
-          <div>
-
-            <span
-              className="
-                inline-block
-                px-4
-                py-2
-                rounded-full
-                bg-orange-100
-                text-orange-600
-                text-sm
-                font-semibold
-              "
-            >
+          <div className="min-w-0">
+            <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-orange-600">
               Інженерні системи • Будинок • Сад
             </span>
 
-            <p
-              className="
-                mt-6
-                text-3xl
-                md:text-5xl
-                font-bold
-                text-slate-900
-                leading-tight
-              "
-            >
-              Комплексні послуги
-              для дому та подвір'я
-            </p>
+            <h1 className="mt-5 text-3xl font-bold leading-tight text-slate-900 sm:mt-6 md:text-5xl">
+              Комплексні послуги для дому та подвір'я
+            </h1>
 
-            <p className="mt-6 text-xl text-slate-600">
-              Електрика, сантехніка,
-              опалення, вентиляція,
-              автополив та догляд
+            <p className="mt-4 text-lg leading-relaxed text-slate-600 sm:mt-6 sm:text-xl">
+              Електрика, сантехніка, опалення, вентиляція, автополив та догляд
               за територією.
             </p>
 
             {/* Кнопки + контакти */}
-            <div className="mt-4 flex flex-wrap items-center gap-6">
-
-              <div className="mt-4 flex flex-wrap gap-3">
-
-                <span
-                  className="
-      bg-green-100
-      text-green-700
-      px-3
-      py-1
-      rounded-full
-      text-sm
-    "
-                >
+            <div className="mt-5 flex flex-wrap items-center gap-5 sm:gap-6">
+              <div className="flex flex-wrap gap-2.5 sm:gap-3">
+                <span className="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700 sm:text-sm">
                   ⚡ Відповідь протягом дня
                 </span>
 
-                <span
-                  className="
-      bg-orange-100
-      text-orange-700
-      px-3
-      py-1
-      rounded-full
-      text-sm
-    "
-                >
+                <span className="rounded-full bg-orange-100 px-3 py-1 text-xs font-medium text-orange-700 sm:text-sm">
                   ✅ Безкоштовна консультація по телефону
                 </span>
-
               </div>
+
               {/* Локація та графік */}
-              <div className="flex flex-col justify-center">
-
-                <p className="font-semibold text-slate-800">
+              <div className="flex flex-col justify-center gap-1">
+                <a
+                  href={`tel:${company.phoneDisplay.replace(/[^\d+]/g, "")}`}
+                  className="font-semibold text-slate-800 hover:text-orange-600"
+                >
                   📞 {company.phoneDisplay}
-                </p>
+                </a>
 
-                <p className="text-slate-600">
+                <p className="text-sm text-slate-600 sm:text-base">
                   📍 {company.location}
                 </p>
 
-                <p className="text-slate-600">
+                <p className="text-sm text-slate-600 sm:text-base">
                   🕒 {company.workTime}
                 </p>
-
               </div>
-
             </div>
-
           </div>
 
-          <HeroProjectSlider />
-
+          {/* Права колонка */}
+          <div className="min-w-0">
+            <HeroProjectSlider />
+          </div>
         </div>
-
       </div>
     </section>
   );
