@@ -58,10 +58,9 @@ export default async function ProjectPage({
               ` • ${project.year}`}
           </p>
 
-          <p className="text-slate-600 mb-12">
+          <p className="whitespace-pre-line text-gray-600 leading-relaxed">
             {project.description}
           </p>
-
           {project.images?.length > 0 && (
             <Gallery
               images={project.images}

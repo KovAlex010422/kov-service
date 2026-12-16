@@ -667,4 +667,32 @@ export const projects = [
       "/portfolio/electrical/electrical_panel_1/process3.webp",
     ],
   },
+
+{
+    id: "electrical-panel-assembly-2",
+
+    title: "Збірка та монтаж електрощитка IP65 з вводом резерву (генератора)",
+
+    category: "Електрика",
+
+    year: "2026",
+
+    featured: true,
+
+    description: `Збірка та встановлення розподільчого електрощитка ETI IP65 у неопалюваному приміщенні приватного будинку.
+
+Встановлено ввідний автомат 25 А, морозостійке реле напруги Промавтоматика РНм 140t (робота до -15 °C), трипозиційний перемикач навантаження під генератор та групові автомати Schneider Electric Resi9.
+
+Внутрішня комутація виконана мідним проводом 6 мм² з наконечниками та мідною гребінкою Hager (10 мм²), а також залишено резерв місця й кабелів під майбутнє підключення гаража чи зарядки електромобіля.
+
+Бюджет на матеріали та обладнання: погоджений замовником — 6 000 грн, фактичний — 6 500 грн.`,
+
+    cover: "/portfolio/electrical/electrical_panel_2/process1.webp",
+
+    images: ["/portfolio/electrical/electrical_panel_2/process1.webp",],
+
+    videos: [
+      "https://www.youtube.com/embed/enIW0SgL6KM",
+    ],
+  },
 ];
