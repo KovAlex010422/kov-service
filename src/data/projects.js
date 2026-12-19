@@ -668,7 +668,7 @@ export const projects = [
     ],
   },
 
-{
+  {
     id: "electrical-panel-assembly-2",
 
     title: "Збірка та монтаж електрощитка IP65 з вводом резерву (генератора)",
@@ -695,4 +695,33 @@ export const projects = [
       "https://www.youtube.com/embed/enIW0SgL6KM",
     ],
   },
+
+  {
+    id: "well-maintenance-80m",
+
+    title: "Обслуговування свердловини 80 м: підйом насоса та заміна кріплення кабелю",
+
+    category: "Водопостачання",
+
+    year: "2026",
+
+    featured: true,
+
+    description:
+      "Діагностика та обслуговування свердловини глибиною близько 80 м через скарги на потрапляння піску, бруду й дрібних камінців. Попередній підйом насоса із 73 м на 70 м лише частково зменшив кількість домішок.\n\nПовністю дістали глибинний насос для огляду труби та кабелю, заміряли фактичний рівень води за допомогою дроту й прозвонки (дзеркало води — на глибині 28 м). Оглянувши рудий наліт на трубі, прийняли рішення підняти насос орієнтовно на 15 м вище у чистішу зону, а стару ізоляційну стрічку, яка перестала тримати кабель, замінили на надійні пластикові хомути-стяжки.",
+
+    video: "https://youtu.be/y01NOZnL1kM",
+
+    cover:
+      "/portfolio/water_supply/well_maintenance_80m/cover.webp",
+
+    images: [
+      "/portfolio/water_supply/well_maintenance_80m/cover.webp",
+      "/portfolio/water_supply/well_maintenance_80m/process1.webp",
+      "/portfolio/water_supply/well_maintenance_80m/process2.webp",
+      "/portfolio/water_supply/well_maintenance_80m/process3.webp",
+
+    ],
+  },
+
 ];
