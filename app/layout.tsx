@@ -12,11 +12,18 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE_URL = "https://www.kov-service.vn.ua";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kov-service.vn.ua"),
-  
+  metadataBase: new URL(SITE_URL),
+
+  alternates: {
+    canonical: "/",
+  },
+
   title: {
-    default: "KOV Service | Електрика, сантехніка, опалення, автополив та ландшафтні роботи у Гайсині",
+    default:
+      "KOV Service | Електрика, сантехніка, опалення, автополив та ландшафтні роботи у Гайсині",
     template: "%s | KOV Service",
   },
 
@@ -36,7 +43,7 @@ export const metadata: Metadata = {
     "вичесування газону Гайсин",
     "підживлення газону Гайсин",
     "підстригання живоплоту Гайсин",
-    "ладшафтні роботи Гайсин",
+    "ландшафтні роботи Гайсин",
     "ландшафтний дизайн Гайсин",
     "інженерні мережі Гайсин",
     "майстер на годину Гайсин",
@@ -55,9 +62,9 @@ export const metadata: Metadata = {
     "вичесування газону Ладижин",
     "підживлення газону Ладижин",
     "підстригання живоплоту Ладижин",
-    "ладшафтні роботи Ладижин",
+    "ландшафтні роботи Ладижин",
     "ландшафтний дизайн Ладижин",
-    "инженерні мережі Ладижин",
+    "інженерні мережі Ладижин",
     "майстер на годину Ладижин",
     "майстер на дім Ладижин",
 
@@ -73,9 +80,9 @@ export const metadata: Metadata = {
     "вичесування газону Умань",
     "підживлення газону Умань",
     "підстригання живоплоту Умань",
-    "ладшафтні роботи Умань",
+    "ландшафтні роботи Умань",
     "ландшафтний дизайн Умань",
-    "инженерні мережі Умань",
+    "інженерні мережі Умань",
     "майстер на годину Умань",
     "майстер на дім Умань",
 
@@ -91,9 +98,9 @@ export const metadata: Metadata = {
     "вичесування газону Немирів",
     "підживлення газону Немирів",
     "підстригання живоплоту Немирів",
-    "ладшафтні роботи Немирів",
+    "ландшафтні роботи Немирів",
     "ландшафтний дизайн Немирів",
-    "инженерні мережі Немирів",
+    "інженерні мережі Немирів",
     "майстер на годину Немирів",
     "майстер на дім Немирів",
 
@@ -109,9 +116,9 @@ export const metadata: Metadata = {
     "вичесування газону Вінниця",
     "підживлення газону Вінниця",
     "підстригання живоплоту Вінниця",
-    "ладшафтні роботи Вінниця",
+    "ландшафтні роботи Вінниця",
     "ландшафтний дизайн Вінниця",
-    "инженерні мережі Вінниця",
+    "інженерні мережі Вінниця",
     "майстер на годину Вінниця",
     "майстер на дім Вінниця",
   ],
@@ -120,7 +127,7 @@ export const metadata: Metadata = {
     title: "KOV Service | Дім • Сад • Сервіс у Гайсині",
     description:
       "Електрика, сантехніка, опалення, автополив та ландшафтні роботи у м. Гайсин та Вінницькій області.",
-    url: "https://kov-service.vn.ua",
+    url: SITE_URL,
     siteName: "KOV Service",
     images: [
       {
@@ -149,42 +156,42 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "KOV Service",
-    "image": "https://kov-service.vn.ua/og-image.jpg",
-    "@id": "https://kov-service.vn.ua/#business",
-    "url": "https://kov-service.vn.ua",
-    "telephone": "+380937456123",
-    "priceRange": "$$",
-    "address": {
+    name: "KOV Service",
+    image: `${SITE_URL}/og-image.jpg`,
+    "@id": `${SITE_URL}/#business`,
+    url: SITE_URL,
+    telephone: "+380937456123",
+    priceRange: "$$",
+    address: {
       "@type": "PostalAddress",
-      "addressLocality": "Гайсин",
-      "addressRegion": "Вінницька область",
-      "addressCountry": "UA"
+      addressLocality: "Гайсин",
+      addressRegion: "Вінницька область",
+      addressCountry: "UA",
     },
-    "geo": {
+    geo: {
       "@type": "GeoCoordinates",
-      "latitude": 48.8105,
-      "longitude": 29.3878
+      latitude: 48.8105,
+      longitude: 29.3878,
     },
-    "openingHoursSpecification": {
+    openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+      dayOfWeek: [
         "Monday",
         "Tuesday",
         "Wednesday",
         "Thursday",
         "Friday",
         "Saturday",
-        "Sunday"
+        "Sunday",
       ],
-      "opens": "08:00",
-      "closes": "20:00"
+      opens: "08:00",
+      closes: "20:00",
     },
-    "areaServed": [
+    areaServed: [
       { "@type": "AdministrativeArea", "name": "Гайсин" },
       { "@type": "AdministrativeArea", "name": "Ладижин" },
-      { "@type": "AdministrativeArea", "name": "Вінницька область" }
-    ]
+      { "@type": "AdministrativeArea", "name": "Вінницька область" },
+    ],
   };
 
   return (

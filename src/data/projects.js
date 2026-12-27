@@ -575,7 +575,7 @@ export const projects = [
     ],
   },
 
-{
+  {
     id: "roof-leak-repair-slate-and-tape-mistakes",
 
     title:

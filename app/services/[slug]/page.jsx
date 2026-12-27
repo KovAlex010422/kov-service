@@ -32,6 +32,9 @@ export async function generateMetadata({
     return {
         title: service.seoTitle,
         description: service.description,
+        alternates: {
+            canonical: `/services/${service.slug}`,
+        },
     };
 }
 

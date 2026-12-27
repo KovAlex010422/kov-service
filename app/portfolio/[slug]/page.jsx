@@ -14,6 +14,24 @@ export async function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }) {
+  const { slug } = await params; // якщо папка називається [id], заміни slug на id
+
+  const project = projects.find((item) => item.id === slug);
+
+  if (!project) {
+    return {};
+  }
+
+  return {
+    title: project.title,
+    description: project.description?.slice(0, 160),
+    alternates: {
+      canonical: `/portfolio/${project.id}`,
+    },
+  };
+}
+
 export default async function ProjectPage({
   params,
 }) {

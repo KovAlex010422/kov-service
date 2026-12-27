@@ -10,6 +10,12 @@ import Image from "next/image";
 
 import { projects } from "@/src/data/projects";
 
+export const metadata = {
+  alternates: {
+    canonical: "/portfolio",
+  },
+};
+
 export default function PortfolioPage() {
   const sortedProjects = useMemo(() => {
     const greenCategories = [
