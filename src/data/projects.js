@@ -574,6 +574,39 @@ export const projects = [
       "/portfolio/apartment_repairs/repair_wall/process3.jpg",
     ],
   },
+
+{
+    id: "roof-leak-repair-slate-and-tape-mistakes",
+
+    title:
+      "Ремонт даху після монтажу сонячних панелей та розбір помилок укладання стрічки",
+
+    category: "Будівельні роботи",
+
+    year: "2026",
+
+    featured: true,
+
+    description:
+      "Після монтажу сонячних панелей під лежачим рядом на шиферній покрівлі почала затікати вода. Щоб дістатися до проблемних ділянок, я відключив панелі, зняв їх і склав у стопку, очистив шифер щітками від пилу й бруду, приготував праймер (бітумна мастика, розведена розчинником «Калоша»), проґрунтував основу, наклеїв бітумну стрічку СТК 100 мм внахлест за стоком води, промастив стики мастикою, після чого повернув панелі на місце, з'єднав їх в одне поле та підключив до системи.\n\nДалі в статті розібрано типові помилки укладання стрічки: відшарування без підготовки й ґрунтування, порушення напрямку (клеїти потрібно знизу вгору внахлест).\n\nЩо можна переглянути на відео нижче: в основному ролику (https://youtu.be/K-I5Aitb3kM) — обстеження, очищення, ґрунтування, поклейка стрічки СТК 100 мм, герметизація стиків і зворотне підключення панелей (сам процес демонтажу та монтажу в кадр не потрапив); у короткому ролику (https://youtu.be/DVB1d4SLmFI) — наочний приклад відшарування стрічки через відсутність підготовки та порушення технології.",
+
+    video: ["https://youtu.be/K-I5Aitb3kM", "https://youtu.be/DVB1d4SLmFI",], 
+
+    cover:
+      "/portfolio/construction/roof_leak_repair_slate/cover.webp",
+
+    images: [
+      "/portfolio/construction/roof_leak_repair_slate/cover.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process1.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process2.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process3.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process4.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process5.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process6.webp",
+      "/portfolio/construction/roof_leak_repair_slate/process7.webp",
+    ],
+  },
+
   {
     id: "heating-boiler-replacement-1",
 
