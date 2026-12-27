@@ -9,8 +9,17 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { projects } from "@/src/data/projects";
 
+function shuffleArray(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export default function HeroProjectSlider() {
-  const sortedProjects = useMemo(() => {
+  const baseProjects = useMemo(() => {
     const greenCategories = [
       "Ландшафтні роботи",
       "Догляд за газоном",
@@ -23,10 +32,17 @@ export default function HeroProjectSlider() {
     ];
   }, []);
 
+  const [slides, setSlides] = useState(baseProjects);
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const transitionTimeoutRef = useRef(null);
+
+  useEffect(() => {
+    if (!baseProjects.length) return;
+    setSlides(shuffleArray(baseProjects));
+    setCurrent(0);
+  }, [baseProjects]);
 
   const clearTransitionTimeout = () => {
     if (transitionTimeoutRef.current) {
@@ -37,7 +53,7 @@ export default function HeroProjectSlider() {
 
   const changeSlide = useCallback(
     (getNextIndex) => {
-      if (!sortedProjects.length) return;
+      if (!slides.length) return;
 
       clearTransitionTimeout();
       setIsVisible(false);
@@ -47,16 +63,16 @@ export default function HeroProjectSlider() {
         setIsVisible(true);
       }, 250);
     },
-    [sortedProjects.length]
+    [slides.length]
   );
 
   const nextSlide = useCallback(() => {
-    changeSlide((prev) => (prev + 1) % sortedProjects.length);
-  }, [changeSlide, sortedProjects.length]);
+    changeSlide((prev) => (prev + 1) % slides.length);
+  }, [changeSlide, slides.length]);
 
   const prevSlide = useCallback(() => {
-    changeSlide((prev) => (prev === 0 ? sortedProjects.length - 1 : prev - 1));
-  }, [changeSlide, sortedProjects.length]);
+    changeSlide((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
+  }, [changeSlide, slides.length]);
 
   const selectSlide = useCallback(
     (index) => {
@@ -67,22 +83,22 @@ export default function HeroProjectSlider() {
   );
 
   useEffect(() => {
-    if (isPaused || sortedProjects.length <= 1) return;
+    if (isPaused || slides.length <= 1) return;
 
     const timer = setInterval(() => {
       nextSlide();
     }, 4500);
 
     return () => clearInterval(timer);
-  }, [isPaused, nextSlide, sortedProjects.length]);
+  }, [isPaused, nextSlide, slides.length]);
 
   useEffect(() => {
     return () => clearTransitionTimeout();
   }, []);
 
-  if (!sortedProjects.length) return null;
+  if (!slides.length) return null;
 
-  const project = sortedProjects[current];
+  const project = slides[current];
 
   return (
     <div
@@ -148,7 +164,7 @@ export default function HeroProjectSlider() {
 
       {/* індикатори */}
       <div className="mx-auto mt-4 flex max-w-full flex-wrap items-center justify-center gap-1.5 px-2 sm:mt-5 sm:gap-2">
-        {sortedProjects.map((item, index) => (
+        {slides.map((item, index) => (
           <button
             key={item.id ?? index}
             type="button"
