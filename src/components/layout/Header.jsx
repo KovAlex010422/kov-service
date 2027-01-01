@@ -6,6 +6,7 @@ import { Menu } from "lucide-react";
 
 import { company } from "@/src/data/company";
 import { MessengerLinks } from "@/src/components/shared/MessengerLinks";
+import ThemeToggle from "@/components/ThemeToggle";
 
 import {
   Sheet,
@@ -49,9 +50,13 @@ export default function Header() {
         top-0
         z-50
         bg-white/90
+        dark:bg-slate-950/90
         backdrop-blur-md
         border-b
         border-orange-100
+        dark:border-slate-800
+        transition-colors
+        duration-300
       "
     >
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
@@ -77,11 +82,11 @@ export default function Header() {
           </div>
 
           <div>
-            <div className="font-bold text-slate-900">
+            <div className="font-bold text-slate-900 dark:text-slate-100">
               KOV Service
             </div>
 
-            <div className="text-xs text-slate-500">
+            <div className="text-xs text-slate-500 dark:text-slate-400">
               Дім • Сад • Сервіс
             </div>
           </div>
@@ -96,10 +101,12 @@ export default function Header() {
               className="
                 relative
                 text-slate-700
+                dark:text-slate-200
                 font-medium
                 transition-colors
                 duration-300
                 hover:text-orange-500
+                dark:hover:text-orange-400
 
                 after:absolute
                 after:left-0
@@ -118,9 +125,10 @@ export default function Header() {
           ))}
         </nav>
 
-        {/* Десктоп кнопка та месенджери */}
+        {/* Десктоп кнопка, тема та месенджери */}
         <div className="hidden md:flex items-center gap-3">
           <MessengerLinks variant="header" />
+          <ThemeToggle />
           <a
             href={`tel:${company.phone}`}
             className="
@@ -138,8 +146,9 @@ export default function Header() {
           </a>
         </div>
 
-        {/* Мобільне меню */}
-        <div className="md:hidden">
+        {/* Мобільна тема + меню */}
+        <div className="md:hidden flex items-center gap-2">
+          <ThemeToggle />
           <Sheet
             open={open}
             onOpenChange={setOpen}
@@ -148,7 +157,10 @@ export default function Header() {
               className="
                 p-2
                 rounded-lg
+                text-slate-900
+                dark:text-slate-100
                 hover:bg-orange-50
+                dark:hover:bg-slate-800
                 transition
               "
             >
@@ -157,10 +169,10 @@ export default function Header() {
 
             <SheetContent
               side="right"
-              className="w-[85vw] sm:w-[420px] p-0 flex flex-col h-full"
+              className="w-[85vw] sm:w-[420px] p-0 flex flex-col h-full bg-white dark:bg-slate-950 dark:border-slate-800"
             >
               {/* Шапка мобільного меню */}
-              <div className="px-5 py-4 border-b flex-shrink-0">
+              <div className="px-5 py-4 border-b dark:border-slate-800 flex-shrink-0">
                 <div className="flex items-center gap-3">
                   <div
                     className="
@@ -179,11 +191,11 @@ export default function Header() {
                   </div>
 
                   <div>
-                    <div className="font-bold text-base text-slate-900">
+                    <div className="font-bold text-base text-slate-900 dark:text-slate-100">
                       KOV Service
                     </div>
 
-                    <div className="text-xs text-slate-500">
+                    <div className="text-xs text-slate-500 dark:text-slate-400">
                       Дім • Сад • Сервіс
                     </div>
                   </div>
@@ -211,10 +223,17 @@ export default function Header() {
                           rounded-xl
                           border
                           border-slate-200
+                          dark:border-slate-800
                           bg-slate-50
+                          dark:bg-slate-900
+                          text-slate-900
+                          dark:text-slate-100
                           hover:bg-orange-50
+                          dark:hover:bg-slate-800
                           hover:border-orange-300
+                          dark:hover:border-orange-500
                           hover:text-orange-500
+                          dark:hover:text-orange-400
                           transition
                           text-center
                         "
@@ -233,6 +252,7 @@ export default function Header() {
                       uppercase
                       tracking-wider
                       text-slate-400
+                      dark:text-slate-500
                       mb-2
                     "
                   >
@@ -253,7 +273,11 @@ export default function Header() {
                         rounded-xl
                         border
                         border-slate-200
+                        dark:border-slate-800
+                        text-slate-900
+                        dark:text-slate-100
                         hover:bg-slate-50
+                        dark:hover:bg-slate-900
                         text-sm
                       "
                     >
@@ -274,7 +298,11 @@ export default function Header() {
                         rounded-xl
                         border
                         border-slate-200
+                        dark:border-slate-800
+                        text-slate-900
+                        dark:text-slate-100
                         hover:bg-slate-50
+                        dark:hover:bg-slate-900
                         text-sm
                       "
                     >
@@ -295,7 +323,11 @@ export default function Header() {
                         rounded-xl
                         border
                         border-slate-200
+                        dark:border-slate-800
+                        text-slate-900
+                        dark:text-slate-100
                         hover:bg-slate-50
+                        dark:hover:bg-slate-900
                         text-sm
                       "
                     >
@@ -307,13 +339,13 @@ export default function Header() {
               </div>
 
               {/* Низ (Телефон і кнопка) */}
-              <div className="border-t p-4 bg-white flex-shrink-0">
+              <div className="border-t dark:border-slate-800 p-4 bg-white dark:bg-slate-950 flex-shrink-0">
                 <div className="flex items-center justify-between mb-3">
                   <div>
-                    <div className="font-bold text-sm text-slate-900">
+                    <div className="font-bold text-sm text-slate-900 dark:text-slate-100">
                       {company.phoneDisplay}
                     </div>
-                    <div className="text-slate-500 text-xs">
+                    <div className="text-slate-500 dark:text-slate-400 text-xs">
                       {company.location}
                     </div>
                   </div>
