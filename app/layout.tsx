@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Snowfall from "@/src/components/Snowfall";
-import ThemeToggle from "@/src/components/ThemeToggle";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -211,9 +210,6 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
         <Snowfall count={40} />
-        <div className="fixed right-4 top-4 z-[60]">
-          <ThemeToggle />
-        </div>
         {children}
       </body>
     </html>
