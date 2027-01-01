@@ -6,7 +6,7 @@ import { Menu } from "lucide-react";
 
 import { company } from "@/src/data/company";
 import { MessengerLinks } from "@/src/components/shared/MessengerLinks";
-import ThemeToggle from "@/components/ThemeToggle";
+import ThemeToggle from "@/src/components/ThemeToggle";
 
 import {
   Sheet,
