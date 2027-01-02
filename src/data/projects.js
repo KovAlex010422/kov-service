@@ -760,6 +760,34 @@ export const projects = [
     ],
   },
 
+  {
+    id: "deye-8kw-inverter-3phase-house",
+
+    title: "Підключення 1-фазного інвертора Deye 8 кВт до 3-фазного будинку",
+
+    category: "Електрика",
+
+    year: "2026",
+
+    featured: true,
+
+    description: `Підключення однофазного гібридного інвертора Deye 8 кВт до трифазного будинку у Гайсині. Під час робіт проведено ревізію електрощитка та частково виправлено помилки попереднього монтажу.
+
+У відео показано процес інтеграції інвертора в існуючу трифазну мережу, організацію резервного живлення та усунення недоліків у щитку для безпечної і стабільної роботи всієї системи.`,
+
+
+    cover: "/portfolio/electrical/deye_8kw_inverter/cover.webp",
+
+    images: [
+      "/portfolio/electrical/deye_8kw_inverter/cover.webp",
+      "/portfolio/electrical/deye_8kw_inverter/process1.webp",
+      "/portfolio/electrical/deye_8kw_inverter/process2.webp",
+    ],
+
+    videos: [
+      "https://www.youtube.com/embed/U5xWDefx6vE",
+    ],
+  },
 
   {
     id: "well-maintenance-80m",
